@@ -27,6 +27,6 @@ Whether or not the item is held in first person, or third person. 0.5 if the ite
 
 ### pommel:is_misc_entity_holding
 
-If item is being held by Villagers, Witches, Pandas, and Foxes. Will includes any other modded entity that uses the _ground_ render mode to render held items. Note that this does still use the ground display transform for the item model, so you can adjust the ground transformations to make models look like they're held better by these entities.
+If item is being held by Villagers, Witches, Pandas, and Foxes. Will include any other modded entity that uses the _ground_ render mode to render held items. Note that this does still use the ground display transform for the item model, so you can adjust the ground transformations to make models look like they're held better by these entities.
 
 **Value:** 0, 1
